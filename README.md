@@ -55,6 +55,9 @@ VITE_FIREBASE_APP_ID=your_app_id
 
 ### 2. Instalasi
 ```bash
+# Clone repository
+git clone https://github.com/ketsar28/pusaka-rasa-pos.git
+
 # Masuk ke folder project
 cd pusaka-rasa-pos
 
